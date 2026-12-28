@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 317"
-  short_description: "圆拙图腾：把照片主体收成燕麦米白底上一个圆润、略笨、水粉蜡笔质感的民艺图腾"
+  short_description: "粗边小徽记·手工丝网印·木柄印章盒：把照片主体收成燕麦米白底上一个圆润、略笨、水粉蜡笔质感的民艺图腾"
   default_prompt: "Use $xxd-panel-317 to turn my photo into Round Naive Totem artwork."

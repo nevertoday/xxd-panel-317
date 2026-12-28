@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 317｜Round Naive Totem: keeps the photo and condenses its subject into one rounded, slightly clumsy folk-craft totem, like a chapter mark in an art book or a private seal used for years — a simplified, soft, irregular outline, natural asymmetry, few details and a few flat colour blocks. Soft gouache, wax-pastel grain, paper fibre and light screenprint texture with a matte finish; a warm neutral ground of off-white, oat or soft grey-beige with the symbol in one or two natural colours such as plant green, lake blue, soft yellow or coral; one symbol only in wide whitespace, with a short note like a handmade tag. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-317 or asks for a naive-modern folk totem, rounded handmade emblem or tactile minimal symbol from a photo.",
-  "short_description": "圆拙图腾：把照片主体收成燕麦米白底上一个圆润、略笨、水粉蜡笔质感的民艺图腾",
+  "short_description": "粗边小徽记·手工丝网印·木柄印章盒：把照片主体收成燕麦米白底上一个圆润、略笨、水粉蜡笔质感的民艺图腾",
   "zh-CN": {
-    "name": "圆拙图腾",
+    "name": "粗边小徽记·手工丝网印·木柄印章盒",
+    "old_name": "圆拙图腾",
+    "open": "想给风景照配一枚专属印章吗？它在粗纸上用斑驳的套色，把实景缩成了一枚带字的徽记。",
+    "points": [
+      {
+        "title": "把霓虹灯牌印成图章",
+        "text": "老集市那张，拱顶三行红字不亮了，带飞白印在深蓝底上。招客的霓虹牌凭这层印痕，成了拱门印章的章面。货摊和浅棕地砖都收进拱框，人影倒清楚了。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "空着纸底当山雾",
+        "text": "雾中山林那张，粗纸上的树冠和山头边缘都带毛糙印痕。山腰白雾干脆没涂颜料，直接空出纸底。省下这一笔，冷杉和山峰被纸色隔开，远近就拉出来了。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "做手工印记，造型和印痕得绑着写。先收成小徽记，再加丝网飞白和纸纹。拍咖啡杯也行，把杯子和热气收成少量哑光色块，就像小店印的标志。",
+    "trick_prompt": "米白粗纸底，将主体简化为独立套色徽记，提取原图少量哑光色块，带手工粗边、丝网飞白与轻微套色偏差，留白配细小短字。",
+    "when": "轮廓清楚的照片都合适，像秋林、雾山、老拱门，或两个背影。",
     "tagline": "保留原照片，把主体收成一个圆润、略笨、像长期用过的民艺小图腾。",
     "look": "照片保持原样，设计部分把主体收成一个圆润、简化的形状：轮廓不完全规则，有自然的不对称，细节很少，靠几块平涂色块认出原物，像艺术书里的章节标记，或一枚用了很多年的私人印章。表面是软水粉和蜡笔颗粒，纸纤维和轻微丝网纹理，哑光。底色是暖米白、燕麦色或柔和灰米色，符号本身用一两种自然色，如植物绿、湖蓝、柔黄或珊瑚红。整张只有这一个符号，四周大片留白；旁边一行短字，像手工标签。",
     "traits": ["稚拙现代", "民艺工艺", "手作误差", "水粉蜡笔", "单一图腾"],
