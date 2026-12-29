@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 317｜Round Naive Totem: keeps the photo and condenses its subject into one rounded, slightly clumsy folk-craft totem, like a chapter mark in an art book or a private seal used for years — a simplified, soft, irregular outline, natural asymmetry, few details and a few flat colour blocks. Soft gouache, wax-pastel grain, paper fibre and light screenprint texture with a matte finish; a warm neutral ground of off-white, oat or soft grey-beige with the symbol in one or two natural colours such as plant green, lake blue, soft yellow or coral; one symbol only in wide whitespace, with a short note like a handmade tag. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-317 or asks for a naive-modern folk totem, rounded handmade emblem or tactile minimal symbol from a photo.",
+  "skill_description": "XXD Panel 317｜Rough Emblem · Hand-Pulled Screenprint · Wooden-Handled Stamp: keeps the photo and condenses its subject into one rounded, slightly clumsy folk-craft totem, like a chapter mark in an art book or a private seal used for years — a simplified, soft, irregular outline, natural asymmetry, few details and a few flat colour blocks. Soft gouache, wax-pastel grain, paper fibre and light screenprint texture with a matte finish; a warm neutral ground of off-white, oat or soft grey-beige with the symbol in one or two natural colours such as plant green, lake blue, soft yellow or coral; one symbol only in wide whitespace, with a short note like a handmade tag. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-317 or asks for a naive-modern folk totem, rounded handmade emblem or tactile minimal symbol from a photo. Formerly Round Naive Totem.",
   "short_description": "粗边小徽记·手工丝网印·木柄印章盒：把照片主体收成燕麦米白底上一个圆润、略笨、水粉蜡笔质感的民艺图腾",
   "zh-CN": {
     "name": "粗边小徽记·手工丝网印·木柄印章盒",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Round Naive Totem",
+    "name": "Rough Emblem · Hand-Pulled Screenprint · Wooden-Handled Stamp",
+    "old_name": "Round Naive Totem",
+    "open": "Want a stamp of your own to go with a landscape photo? On rough paper, mottled overprints shrink the real scene into a little emblem with lettering.",
+    "points": [
+      {
+        "title": "Print the neon sign as a stamp",
+        "text": "In the old market image, the three lines of red lettering in the arch no longer glow; they are printed with broken ink on a dark blue ground. That print texture turns the neon sign used to attract customers into the face of an arch-shaped stamp. The stalls and pale brown floor tiles fit inside the arch, while the figures come through clearly.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "Leave the paper bare for mountain mist",
+        "text": "In the misty mountain forest image, the treetops and mountain edges have a rough, ragged print texture on the paper. The white mist along the mountainside is left unpainted, with the paper showing through. That one spared stroke separates the firs from the peaks by the colour of the paper, bringing out the distance.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "For a handmade print, describe the shape and the print marks together. First reduce it to a little emblem, then add broken ink from screenprinting and paper grain. A coffee cup works too: reduce the cup and its steam to a few matte colour blocks, like a small shop's printed mark.",
+    "trick_prompt": "On a rough, off-white paper ground, simplify the subject into a freestanding overprinted emblem; use a few matte colour blocks sampled from the original image, with handmade rough edges, broken ink from screenprinting, slight misregistration, open space, and a few small words.",
+    "when": "Works well with photos that have clear outlines, such as an autumn forest, misty mountains, an old arch, or two people seen from the back.",
     "tagline": "Keeps your photo and turns the subject into one rounded, slightly clumsy folk totem that looks long in use.",
     "look": "The photo stays as it is. The design reduces the subject to one rounded, simplified shape with a not-quite-regular outline, natural asymmetry and very little detail, recognisable from a few flat colour blocks, like a chapter mark in an art book or a private seal used for years. The surface shows soft gouache, wax-pastel grain, paper fibre and a light screenprint texture, all matte. The ground is warm off-white, oat or soft grey-beige, and the symbol itself takes one or two natural colours such as plant green, lake blue, soft yellow or coral. There is only this one symbol in wide whitespace, with one short line beside it like a handmade tag.",
     "traits": ["Naive modern", "Folk craft", "Handmade error", "Gouache and crayon", "Single totem"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "まるい素朴トーテム",
-    "tagline": "写真はそのままに、主役を丸くて少し不器用な、長く使い込まれたような民藝の小さなトーテムにします。",
+    "name": "粗い縁の小さな徽章・手刷りシルクスクリーン・木柄の印章箱",
+    "old_name": "まるい素朴トーテム",
+    "open": "風景写真に、オリジナルの印章を添えてみませんか。粗い紙にかすれた色を重ね、実景を文字入りの小さな印章の図柄にまとめています。",
+    "points": [
+      {
+        "title": "ネオン看板を印章に",
+        "text": "古い市場の絵では、アーチの上部にある3行の赤い文字はもう光らず、濃紺の地にかすれて刷られています。客を呼ぶネオン看板は、このかすれた印痕によって、アーチ型の印章の図柄になりました。屋台と薄茶色のタイルもアーチの中に収まり、人影の輪郭はむしろくっきりしています。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "紙の地を山霧に",
+        "text": "霧の山林の絵では、粗い紙に刷った木々の梢や山の稜線に、ざらついた印痕があります。山腹の白い霧は、あえて色を塗らず、紙の地をそのまま残しています。このひと手間を省いたことで、モミの木と峰が紙色で分かれ、遠近が生まれています。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "手刷りの印を作るなら、形と印痕をセットでプロンプトに書きます。まず小さな徽章にまとめ、シルクスクリーンのかすれと紙の目を加えます。コーヒーカップを撮った写真でも、カップと湯気を数色のマットな色面にまとめれば、小さなお店のロゴのようになります。",
+    "trick_prompt": "生成り色の粗い紙を背景に、主役を独立した重ね刷りの徽章に簡略化する。元の写真から少量のマットな色面を取り出し、手作業らしい粗い縁、シルクスクリーンのかすれ、わずかな版ズレを加え、余白と小さな文字を残す。",
+    "when": "輪郭がはっきりした写真に向いています。秋の森、霧の山、古いアーチ、2人の後ろ姿などです。",
+    "tagline": "元の写真を残し、主役を丸みのある、少し不器用な、長く使われてきた民芸の小さなトーテムのようにまとめます。",
     "look": "写真はそのまま残し、デザイン側は主役を丸く簡略な形ひとつにまとめます。輪郭は完全には整わず、自然な非対称があり、細部はわずかで、いくつかの平塗りの色面で元の姿がわかります。作品集の章扉の印や、何年も使われてきた私印のようです。表面は柔らかなガッシュとクレヨンの粒子、紙の繊維、軽いシルクスクリーンの質感で、マットです。地は温かな生成り、オートミール、柔らかなグレージュで、シンボル自体は植物の緑、湖の青、淡い黄、コーラルなど自然な色を一、二色だけ使います。画面にはこのシンボルひとつだけで周りは大きな余白、横に手作りのタグのような短い一行を添えます。",
-    "traits": ["素朴なモダン", "民藝の手仕事", "手作りのずれ", "ガッシュとクレヨン", "ひとつのトーテム"],
+    "traits": ["素朴なモダン", "民芸の手仕事", "手作りのゆらぎ", "ガッシュとクレヨン", "ひとつのトーテム"],
     "good": [
       "丸くシンプルな主役ひとつ：土の壺、めんどり、丸屋根の小屋、りんご",
       "静かな暮らしの気配がある写真：窓辺のパン、日なたの猫、畑の一本の木",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "둥글고 소박한 토템",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 둥글고 조금 서툴며 오래 써 온 듯한 민예 토템으로 만듭니다.",
+    "name": "거친 테두리 엠블럼 · 수작업 실크스크린 · 나무 손잡이 도장",
+    "old_name": "둥글고 소박한 토템",
+    "open": "풍경 사진을 나만의 도장 무늬로 만들어 보고 싶나요? 거친 종이에 색을 조금씩 어긋나게 겹쳐 찍어, 실제 풍경을 글자가 들어간 작은 배지로 줄였어요.",
+    "points": [
+      {
+        "title": "네온 간판을 도장 문양으로",
+        "text": "옛 시장 그림에서는 아치 윗부분의 빨간 글자 세 줄이 더는 빛나지 않고, 잉크가 군데군데 빠진 채 짙은 파란 바탕에 찍혀 있어요. 사람을 부르던 네온 간판이 이 인쇄 자국 덕분에 아치 모양 도장 무늬가 됐어요. 가판대와 연한 갈색 타일 바닥도 아치 틀 안에 들어가고, 사람 모습은 또렷해졌어요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "종이 바탕을 산안개로 비워 두기",
+        "text": "안개 낀 산림 그림에서는 거친 종이에 찍힌 나무 꼭대기와 산봉우리 가장자리가 모두 까슬까슬해요. 산허리의 흰 안개는 아예 물감을 칠하지 않고 종이 바탕을 그대로 비워 뒀어요. 이 부분에 색을 칠하지 않은 덕분에 전나무와 산봉우리가 종이색으로 나뉘어, 원근감이 살아나요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "손으로 찍은 무늬를 만들 때는 모양과 찍힌 자국을 함께 프롬프트에 적어요. 작은 배지 모양으로 정리한 뒤, 실크스크린의 잉크가 군데군데 빠진 질감과 종이 결을 더해요. 커피잔을 찍어도 좋아요. 잔과 김을 적은 수의 무광 색면으로 정리하면 작은 가게에서 찍은 상표처럼 보여요.",
+    "trick_prompt": "미색의 거친 종이 바탕, 주인공을 독립된 색판 인쇄 배지로 단순화, 원본 사진에서 적은 수의 무광 색면 추출, 손으로 찍은 듯한 거친 테두리와 실크스크린의 잉크가 군데군데 빠진 질감, 미세한 인쇄 어긋남, 여백과 작고 짧은 문구",
+    "when": "윤곽이 뚜렷한 사진에 잘 어울려요. 가을 숲, 안개 낀 산, 오래된 아치형 문, 또는 두 사람의 뒷모습 같은 사진이에요.",
+    "tagline": "원본 사진은 그대로 두고, 주인공을 둥글고 조금 서툴게 다듬어 오래 손때 묻은 민예 토템처럼 만들어요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 둥글고 단순한 형태 하나로 줄입니다. 윤곽은 완전히 고르지 않고 자연스러운 비대칭이 있으며 세부는 아주 적어, 평면 색면 몇 개로 원래 모습을 알아봅니다. 작품집의 장 표지 표식이나 오래 써 온 개인 도장 같습니다. 표면은 부드러운 과슈와 크레용 입자, 종이 섬유, 가벼운 실크스크린 질감으로 무광입니다. 바탕은 따뜻한 미색, 오트밀, 부드러운 그레이지이고, 심벌 자체는 식물 초록, 호수 빛 파랑, 연노랑, 코랄 같은 자연색을 한두 가지만 씁니다. 화면에는 이 심벌 하나뿐이고 둘레는 넓게 비우며, 옆에 손으로 만든 태그 같은 짧은 한 줄을 붙입니다.",
-    "traits": ["소박한 모던", "민예 공예", "손작업의 오차", "과슈와 크레용", "단일 토템"],
+    "traits": ["서툰 현대풍", "민예", "손작업의 오차", "과슈와 크레용", "하나의 토템"],
     "good": [
       "둥글고 단순한 주인공 하나: 옹기, 암탉, 둥근 지붕 오두막, 사과",
       "조용한 생활감이 있는 사진: 창가의 빵, 햇볕 쬐는 고양이, 밭 가운데 나무 한 그루",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "طوطم مستدير ساذج",
-    "tagline": "يحتفظ بصورتك ويحوّل عنصرها إلى طوطم شعبي صغير مستدير وأخرق قليلاً كأنه استُعمل طويلاً.",
+    "name": "شارة خشنة · طباعة يدوية بالشاشة الحريرية · ختم بمقبض خشبي",
+    "old_name": "طوطم مستدير ساذج",
+    "open": "هل ترغب في ختم خاص لصور المناظر؟ على ورق خشن، تختزل طبعات الألوان المتراكبة والمتفاوتة المشهد الحقيقي إلى شارة صغيرة تحمل كلمات.",
+    "points": [
+      {
+        "title": "تحويل لافتة النيون إلى ختم",
+        "text": "في صورة السوق القديم، تظهر ثلاثة أسطر من الكلمات الحمراء على القوس، وقد انطفأت أضواؤها وطُبعت بحبر متقطع على أرضية زرقاء داكنة. بفضل أثر الطباعة هذا، تحوّلت لافتة النيون التي كانت تجذب الزبائن إلى سطح ختم على هيئة قوس. اجتمعت الأكشاك وبلاطات الأرضية البنية الفاتحة داخل إطار القوس، بينما ظلّت هيئات الناس واضحة.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "ترك الورق ليصير ضباب الجبل",
+        "text": "في صورة الجبال والغابة وسط الضباب، تبدو أطراف الأشجار والقمم على الورق الخشن بطبعة خشنة غير منتظمة. أما الضباب الأبيض عند منتصف الجبل، فبقي بلا طلاء، فظهر لون الورق. يفصل لون الورق أشجار التنوب عن القمم، فتبرز المسافة بين القريب والبعيد.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "لصنع ختم يدوي، اجمع في الموجّه بين وصف الشكل وأثر طباعته. اختزله أولاً إلى شارة صغيرة، ثم أضف انقطاعات الحبر التي تتركها الطباعة بالشاشة الحريرية، مع إبراز ملمس الورق. ويمكن تطبيق الفكرة على صورة فنجان قهوة أيضاً: اختزل الفنجان والبخار إلى بضع مساحات لونية مطفأة، كأنها شعار مطبوع لمتجر صغير.",
+    "trick_prompt": "خلفية من ورق عاجي خشن، اختزال العنصر الرئيسي إلى شارة مستقلة مطبوعة بألوان متراكبة، استخلاص بضع مساحات لونية مطفأة من الصورة الأصلية، حواف خشنة بطابع يدوي، وانقطاعات حبر من الطباعة بالشاشة الحريرية مع انزياح طفيف في الطباعة، مساحات من لون الورق مع كلمات قصيرة صغيرة.",
+    "when": "تناسب هذه المعالجة الصور ذات الخطوط الخارجية الواضحة، مثل غابة خريفية أو جبل ضبابي أو قوس قديم أو شخصين يظهران من الخلف.",
+    "tagline": "يحافظ على الصورة الأصلية ويحوّل العنصر الرئيسي إلى طوطم شعبي صغير، مستدير وبدائي قليلاً، كأنه استُخدم طويلاً.",
     "look": "تبقى الصورة كما هي، ويختصر التصميم العنصر في شكل واحد مستدير ومبسّط، بخط خارجي غير منتظم تماماً وتناظر طبيعي ناقص وتفاصيل قليلة جداً، يُعرف الأصل فيه من بضع مساحات لونية مسطحة، كعلامة فصل في كتاب فني أو ختم شخصي استُعمل سنوات. على السطح غواش ناعم وحبيبات أقلام الشمع وألياف الورق وملمس خفيف للشاشة الحريرية، وكله مطفأ. الخلفية بيضاء دافئة أو بلون الشوفان أو بيج رمادي ناعم، والرمز نفسه بلون أو لونين طبيعيين مثل الأخضر النباتي أو أزرق البحيرة أو الأصفر الناعم أو المرجاني. لا يوجد إلا هذا الرمز في فراغ واسع، وبجانبه سطر قصير كبطاقة مصنوعة يدوياً.",
-    "traits": ["حداثة ساذجة", "حِرفة شعبية", "أخطاء اليد", "غواش وشمع", "طوطم واحد"],
+    "traits": ["حداثة ببساطة طفولية", "حرفة شعبية", "تفاوتات ناتجة عن العمل اليدوي", "غواش وألوان شمعية", "طوطم واحد"],
     "good": [
       "عنصر واحد مستدير وبسيط: جرّة فخار، دجاجة، كوخ بقبة، تفاحة",
       "صور فيها هدوء الحياة اليومية: خبز على حافة النافذة، قطة في الشمس، شجرة وحيدة في حقل",

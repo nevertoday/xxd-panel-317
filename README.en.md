@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 317｜Round Naive Totem
+# XXD Panel 317｜Rough Emblem · Hand-Pulled Screenprint · Wooden-Handled Stamp
 
 **Keeps your photo and turns the subject into one rounded, slightly clumsy folk totem that looks long in use.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Want a stamp of your own to go with a landscape photo? On rough paper, mottled overprints shrink the real scene into a little emblem with lettering.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Print the neon sign as a stamp"><br><strong>Print the neon sign as a stamp</strong><br>In the old market image, the three lines of red lettering in the arch no longer glow; they are printed with broken ink on a dark blue ground. That print texture turns the neon sign used to attract customers into the face of an arch-shaped stamp. The stalls and pale brown floor tiles fit inside the arch, while the figures come through clearly.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Leave the paper bare for mountain mist"><br><strong>Leave the paper bare for mountain mist</strong><br>In the misty mountain forest image, the treetops and mountain edges have a rough, ragged print texture on the paper. The white mist along the mountainside is left unpainted, with the paper showing through. That one spared stroke separates the firs from the peaks by the colour of the paper, bringing out the distance.</td>
+  </tr>
+</table>
+
+**Steal this trick:** For a handmade print, describe the shape and the print marks together. First reduce it to a little emblem, then add broken ink from screenprinting and paper grain. A coffee cup works too: reduce the cup and its steam to a few matte colour blocks, like a small shop's printed mark.
+
+Copy this line:
+
+> On a rough, off-white paper ground, simplify the subject into a freestanding overprinted emblem; use a few matte colour blocks sampled from the original image, with handmade rough edges, broken ink from screenprinting, slight misregistration, open space, and a few small words.
+
+**When to use it:** Works well with photos that have clear outlines, such as an autumn forest, misty mountains, an old arch, or two people seen from the back.
+
+**Formerly:** Round Naive Totem<br>**Keywords:** Naive modern · Folk craft · Handmade error · Gouache and crayon · Single totem
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 317 prompt.
 
-- **What it looks like:** The photo stays as it is. The design reduces the subject to one rounded, simplified shape with a not-quite-regular outline, natural asymmetry and very little detail, recognisable from a few flat colour blocks, like a chapter mark in an art book or a private seal used for years. The surface shows soft gouache, wax-pastel grain, paper fibre and a light screenprint texture, all matte. The ground is warm off-white, oat or soft grey-beige, and the symbol itself takes one or two natural colours such as plant green, lake blue, soft yellow or coral. There is only this one symbol in wide whitespace, with one short line beside it like a handmade tag.
-- **Keywords:** Naive modern · Folk craft · Handmade error · Gouache and crayon · Single totem
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
